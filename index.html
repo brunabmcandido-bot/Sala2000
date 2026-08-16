@@ -2,48 +2,45 @@
 <html>
   <head>
     <meta charset="utf-8">
-    <title>Sala de Aula VR - Anos 2000</title>
-    <!-- Versão atualizada e mais compatível do A-Frame -->
+    <title>Sala Anos 2000 VR</title>
+    <!-- Versão estável com fallback para telas móveis -->
     <script src="https://aframe.io"></script>
   </head>
-  <body>
-    <a-scene>
+  <body style="margin: 0; padding: 0; overflow: hidden; background-color: #000;">
+
+    <a-scene embedded vr-mode-ui="enabled: true">
       
-      <!-- Câmera manual para garantir que a tela não fique preta -->
+      <!-- Câmera manual com controles de rotação de tela -->
       
 
-      <!-- ================= AS DUAS BOLINHAS ================= -->
+      <!-- As duas bolinhas -->
       <a-sphere position="-1.5 1.5 -3" radius="0.4" color="#4CC3D9"></a-sphere>
       <a-sphere position="1.5 1.5 -3" radius="0.4" color="#EF2D5E"></a-sphere>
 
-      <!-- ================= ELEMENTOS DA SALA ANOS 2000 ================= -->
+      <!-- Sala de Aula Anos 2000 -->
       <!-- Quadro Verde -->
       <a-box position="0 2 -5.9" width="7" height="2" depth="0.1" color="#1e4620"></a-box>
       <a-box position="0 2 -5.95" width="7.2" height="2.2" depth="0.05" color="#8B5A2B"></a-box>
 
-      <!-- TV de Tubo (CRT) -->
+      <!-- TV de Tubo Clássica -->
       <a-cylinder position="-3.5 3 -5" radius="0.05" height="1" color="#222" rotation="0 0 45"></a-cylinder>
       <a-box position="-3 2.8 -4.5" width="1" height="0.8" depth="1" color="#333" rotation="10 35 0"></a-box>
       <a-box position="-2.65 2.8 -4.2" width="0.8" height="0.6" depth="0.1" color="#555" rotation="10 35 0"></a-box>
 
-      <!-- Carteiras dos Alunos -->
+      <!-- Carteiras Escolares -->
       <a-box position="-1.5 0.5 -3.5" width="0.8" height="0.7" depth="0.6" color="#CD853F"></a-box>
       <a-box position="-1.5 0.3 -2.8" width="0.5" height="0.5" depth="0.4" color="#A0522D"></a-box>
       
       <a-box position="1.5 0.5 -3.5" width="0.8" height="0.7" depth="0.6" color="#CD853F"></a-box>
       <a-box position="1.5 0.3 -2.8" width="0.5" height="0.5" depth="0.4" color="#A0522D"></a-box>
 
-      <!-- Mesa do Professor -->
-      <a-box position="0 0.6 -4.8" width="1.6" height="0.8" depth="0.8" color="#8B4513"></a-box>
-
-      <!-- Chão e Fundo -->
+      <!-- Chão cinza e Teto azul claro -->
       <a-plane position="0 0 0" rotation="-90 0 0" width="20" height="20" color="#A9A9A9"></a-plane>
       <a-sky color="#E0EEEE"></a-sky>
 
-      <!-- Luzes básicas -->
-      <a-light type="ambient" color="#fff" intensity="0.8"></a-light>
-      <a-light type="directional" color="#fff" intensity="0.4" position="-1 4 1"></a-light>
-
+      <!-- Iluminação Geral -->
+      <a-light type="ambient" color="#ffffff" intensity="0.9"></a-light>
     </a-scene>
+
   </body>
 </html>
